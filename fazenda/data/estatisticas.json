@@ -1,0 +1,13 @@
+{
+ "area_ha": 608.9,
+ "perimetro_km": 14.91,
+ "tarefas": 1398,
+ "elev_min": 220.8,
+ "elev_max": 252.0,
+ "elev_media": 237.1,
+ "decliv_media": 2.4,
+ "decliv_max": 9.6,
+ "drenagem_km": 5.33,
+ "depressoes_ha": 32.6,
+ "cars_vizinhos": 191
+}
